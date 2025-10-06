@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lab_services_student\\source\\repos\\ST10433960ABCRetailers\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0ED066A-B75C-4BE0-AC0D-0640ED9C9E05}|ST10433960ABCRetailers\\ST10433960ABCRetailers.csproj|c:\\users\\lab_services_student\\source\\repos\\st10433960abcretailers\\st10433960abcretailers\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0ED066A-B75C-4BE0-AC0D-0640ED9C9E05}|ST10433960ABCRetailers\\ST10433960ABCRetailers.csproj|solutionrelative:st10433960abcretailers\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0ED066A-B75C-4BE0-AC0D-0640ED9C9E05}|ST10433960ABCRetailers\\ST10433960ABCRetailers.csproj|c:\\users\\lab_services_student\\source\\repos\\st10433960abcretailers\\st10433960abcretailers\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0ED066A-B75C-4BE0-AC0D-0640ED9C9E05}|ST10433960ABCRetailers\\ST10433960ABCRetailers.csproj|solutionrelative:st10433960abcretailers\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0ED066A-B75C-4BE0-AC0D-0640ED9C9E05}|ST10433960ABCRetailers\\ST10433960ABCRetailers.csproj|c:\\users\\lab_services_student\\source\\repos\\st10433960abcretailers\\st10433960abcretailers\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D0ED066A-B75C-4BE0-AC0D-0640ED9C9E05}|ST10433960ABCRetailers\\ST10433960ABCRetailers.csproj|solutionrelative:st10433960abcretailers\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F765C0-3ABA-436A-A239-724DB6799E59}|ABCRetailers.Functions\\ABCRetailers.Functions.csproj|c:\\users\\lab_services_student\\source\\repos\\st10433960abcretailers\\abcretailers.functions\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B6F765C0-3ABA-436A-A239-724DB6799E59}|ABCRetailers.Functions\\ABCRetailers.Functions.csproj|solutionrelative:abcretailers.functions\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F765C0-3ABA-436A-A239-724DB6799E59}|ABCRetailers.Functions\\ABCRetailers.Functions.csproj|c:\\users\\lab_services_student\\source\\repos\\st10433960abcretailers\\abcretailers.functions\\models\\apimodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F765C0-3ABA-436A-A239-724DB6799E59}|ABCRetailers.Functions\\ABCRetailers.Functions.csproj|solutionrelative:abcretailers.functions\\models\\apimodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F765C0-3ABA-436A-A239-724DB6799E59}|ABCRetailers.Functions\\ABCRetailers.Functions.csproj|c:\\users\\lab_services_student\\source\\repos\\st10433960abcretailers\\abcretailers.functions\\helpers\\multiparthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F765C0-3ABA-436A-A239-724DB6799E59}|ABCRetailers.Functions\\ABCRetailers.Functions.csproj|solutionrelative:abcretailers.functions\\helpers\\multiparthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F765C0-3ABA-436A-A239-724DB6799E59}|ABCRetailers.Functions\\ABCRetailers.Functions.csproj|c:\\users\\lab_services_student\\source\\repos\\st10433960abcretailers\\abcretailers.functions\\helpers\\map.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F765C0-3ABA-436A-A239-724DB6799E59}|ABCRetailers.Functions\\ABCRetailers.Functions.csproj|solutionrelative:abcretailers.functions\\helpers\\map.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F765C0-3ABA-436A-A239-724DB6799E59}|ABCRetailers.Functions\\ABCRetailers.Functions.csproj|c:\\users\\lab_services_student\\source\\repos\\st10433960abcretailers\\abcretailers.functions\\helpers\\httpjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F765C0-3ABA-436A-A239-724DB6799E59}|ABCRetailers.Functions\\ABCRetailers.Functions.csproj|solutionrelative:abcretailers.functions\\helpers\\httpjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F765C0-3ABA-436A-A239-724DB6799E59}|ABCRetailers.Functions\\ABCRetailers.Functions.csproj|c:\\users\\lab_services_student\\source\\repos\\st10433960abcretailers\\abcretailers.functions\\host.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B6F765C0-3ABA-436A-A239-724DB6799E59}|ABCRetailers.Functions\\ABCRetailers.Functions.csproj|solutionrelative:abcretailers.functions\\host.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0ED066A-B75C-4BE0-AC0D-0640ED9C9E05}|ST10433960ABCRetailers\\ST10433960ABCRetailers.csproj|c:\\users\\lab_services_student\\source\\repos\\st10433960abcretailers\\st10433960abcretailers\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D0ED066A-B75C-4BE0-AC0D-0640ED9C9E05}|ST10433960ABCRetailers\\ST10433960ABCRetailers.csproj|solutionrelative:st10433960abcretailers\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lab_services_student\\source\\repos\\ST10433960ABCRetailers\\ABCRetailers.Functions\\Function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ABCRetailers.Functions\\Function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ST10433960ABCRetailers\\ST10433960ABCRetailers\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ST10433960ABCRetailers\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ST10433960ABCRetailers\\ST10433960ABCRetailers\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ST10433960ABCRetailers\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-06T19:45:04.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ST10433960ABCRetailers\\ST10433960ABCRetailers\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ST10433960ABCRetailers\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ST10433960ABCRetailers\\ST10433960ABCRetailers\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ST10433960ABCRetailers\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAcwM4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-06T19:43:51.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApiModels.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ST10433960ABCRetailers\\ABCRetailers.Functions\\Models\\ApiModels.cs",
+              "RelativeDocumentMoniker": "ABCRetailers.Functions\\Models\\ApiModels.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ST10433960ABCRetailers\\ABCRetailers.Functions\\Models\\ApiModels.cs",
+              "RelativeToolTip": "ABCRetailers.Functions\\Models\\ApiModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T12:23:56.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MultiPartHelper.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ST10433960ABCRetailers\\ABCRetailers.Functions\\Helpers\\MultiPartHelper.cs",
+              "RelativeDocumentMoniker": "ABCRetailers.Functions\\Helpers\\MultiPartHelper.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ST10433960ABCRetailers\\ABCRetailers.Functions\\Helpers\\MultiPartHelper.cs",
+              "RelativeToolTip": "ABCRetailers.Functions\\Helpers\\MultiPartHelper.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T12:23:51.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Map.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ST10433960ABCRetailers\\ABCRetailers.Functions\\Helpers\\Map.cs",
+              "RelativeDocumentMoniker": "ABCRetailers.Functions\\Helpers\\Map.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ST10433960ABCRetailers\\ABCRetailers.Functions\\Helpers\\Map.cs",
+              "RelativeToolTip": "ABCRetailers.Functions\\Helpers\\Map.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T12:23:46.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HttpJson.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ST10433960ABCRetailers\\ABCRetailers.Functions\\Helpers\\HttpJson.cs",
+              "RelativeDocumentMoniker": "ABCRetailers.Functions\\Helpers\\HttpJson.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ST10433960ABCRetailers\\ABCRetailers.Functions\\Helpers\\HttpJson.cs",
+              "RelativeToolTip": "ABCRetailers.Functions\\Helpers\\HttpJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T12:23:40.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "host.json",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ST10433960ABCRetailers\\ABCRetailers.Functions\\host.json",
+              "RelativeDocumentMoniker": "ABCRetailers.Functions\\host.json",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ST10433960ABCRetailers\\ABCRetailers.Functions\\host.json",
+              "RelativeToolTip": "ABCRetailers.Functions\\host.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-06T12:23:27.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ST10433960ABCRetailers\\ST10433960ABCRetailers\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ST10433960ABCRetailers\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ST10433960ABCRetailers\\ST10433960ABCRetailers\\appsettings.Development.json",
+              "RelativeToolTip": "ST10433960ABCRetailers\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-06T12:19:22.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "local.settings.json",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ST10433960ABCRetailers\\ABCRetailers.Functions\\local.settings.json",
+              "RelativeDocumentMoniker": "ABCRetailers.Functions\\local.settings.json",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ST10433960ABCRetailers\\ABCRetailers.Functions\\local.settings.json",
+              "RelativeToolTip": "ABCRetailers.Functions\\local.settings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-06T12:11:45.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ST10433960ABCRetailers\\ST10433960ABCRetailers\\appsettings.json",
+              "RelativeDocumentMoniker": "ST10433960ABCRetailers\\appsettings.json",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ST10433960ABCRetailers\\ST10433960ABCRetailers\\appsettings.json",
+              "RelativeToolTip": "ST10433960ABCRetailers\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-06T12:11:31.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Function1.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ST10433960ABCRetailers\\ABCRetailers.Functions\\Function1.cs",
+              "RelativeDocumentMoniker": "ABCRetailers.Functions\\Function1.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ST10433960ABCRetailers\\ABCRetailers.Functions\\Function1.cs",
+              "RelativeToolTip": "ABCRetailers.Functions\\Function1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:45:38.307Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

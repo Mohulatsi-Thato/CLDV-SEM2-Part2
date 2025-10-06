@@ -1,0 +1,668 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3CE30AD-34BE-D7B0-B1FF-CA59FC020092}|..\\..\\ABCRetailers.Functions\\ABCRetailers.Functions\\ABCRetailers.Functions.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers.functions\\abcretailers.functions\\functions\\productfunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\tc\\AppData\\Local\\Temp\\.vsdbgsrc\\fc76e0ba7b30ad23dfff94e0e9ed0fbccd730aaaae4d3e725b83191b3a2c2823\\DirectFunctionExecutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3CE30AD-34BE-D7B0-B1FF-CA59FC020092}|..\\..\\ABCRetailers.Functions\\ABCRetailers.Functions\\ABCRetailers.Functions.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers.functions\\abcretailers.functions\\functions\\customerfunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3CE30AD-34BE-D7B0-B1FF-CA59FC020092}|..\\..\\ABCRetailers.Functions\\ABCRetailers.Functions\\ABCRetailers.Functions.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers.functions\\abcretailers.functions\\functions\\orderfunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3CE30AD-34BE-D7B0-B1FF-CA59FC020092}|..\\..\\ABCRetailers.Functions\\ABCRetailers.Functions\\ABCRetailers.Functions.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers.functions\\abcretailers.functions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\tc\\AppData\\Local\\Temp\\.vsdbgsrc\\3ff527b88c9f0e41ac9a8007673270971478c00f\\GeneratedFunctionExecutor.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3CE30AD-34BE-D7B0-B1FF-CA59FC020092}|..\\..\\ABCRetailers.Functions\\ABCRetailers.Functions\\ABCRetailers.Functions.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers.functions\\abcretailers.functions\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\services\\functionsapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:services\\functionsapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\abcretailers.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:abcretailers.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\views\\order\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:views\\order\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\models\\viewmodels\\ordercreateview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:models\\viewmodels\\ordercreateview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\services\\mockfunctionsapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:services\\mockfunctionsapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\abcretailers.functions.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:abcretailers.functions.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\views\\order\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:views\\order\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\services\\ifunctionsapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:services\\ifunctionsapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\views\\order\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:views\\order\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\views\\upload\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:views\\upload\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\models\\fileuploadmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:models\\fileuploadmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\views\\customer\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:views\\customer\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\views\\customer\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:views\\customer\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\models\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:models\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|c:\\users\\tc\\onedrive\\desktop\\abcretailers\\abcretailers\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A16D592F-B99E-4731-9941-1247622F16DA}|ABCRetailers.csproj|solutionrelative:models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerFunction.cs",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers.Functions\\ABCRetailers.Functions\\Functions\\CustomerFunction.cs",
+              "RelativeDocumentMoniker": "..\\..\\ABCRetailers.Functions\\ABCRetailers.Functions\\Functions\\CustomerFunction.cs",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers.Functions\\ABCRetailers.Functions\\Functions\\CustomerFunction.cs",
+              "RelativeToolTip": "..\\..\\ABCRetailers.Functions\\ABCRetailers.Functions\\Functions\\CustomerFunction.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAuwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:09:40.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderFunction.cs",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers.Functions\\ABCRetailers.Functions\\Functions\\OrderFunction.cs",
+              "RelativeDocumentMoniker": "..\\..\\ABCRetailers.Functions\\ABCRetailers.Functions\\Functions\\OrderFunction.cs",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers.Functions\\ABCRetailers.Functions\\Functions\\OrderFunction.cs",
+              "RelativeToolTip": "..\\..\\ABCRetailers.Functions\\ABCRetailers.Functions\\Functions\\OrderFunction.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAuwFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:07:53.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DirectFunctionExecutor.cs",
+              "DocumentMoniker": "C:\\Users\\tc\\AppData\\Local\\Temp\\.vsdbgsrc\\fc76e0ba7b30ad23dfff94e0e9ed0fbccd730aaaae4d3e725b83191b3a2c2823\\DirectFunctionExecutor.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\fc76e0ba7b30ad23dfff94e0e9ed0fbccd730aaaae4d3e725b83191b3a2c2823\\DirectFunctionExecutor.cs",
+              "ToolTip": "C:\\Users\\tc\\AppData\\Local\\Temp\\.vsdbgsrc\\fc76e0ba7b30ad23dfff94e0e9ed0fbccd730aaaae4d3e725b83191b3a2c2823\\DirectFunctionExecutor.cs [Read Only]",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\fc76e0ba7b30ad23dfff94e0e9ed0fbccd730aaaae4d3e725b83191b3a2c2823\\DirectFunctionExecutor.cs [Read Only]",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAwwHYAAAADAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:04:22.904Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductFunction.cs",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers.Functions\\ABCRetailers.Functions\\Functions\\ProductFunction.cs",
+              "RelativeDocumentMoniker": "..\\..\\ABCRetailers.Functions\\ABCRetailers.Functions\\Functions\\ProductFunction.cs",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers.Functions\\ABCRetailers.Functions\\Functions\\ProductFunction.cs*",
+              "RelativeToolTip": "..\\..\\ABCRetailers.Functions\\ABCRetailers.Functions\\Functions\\ProductFunction.cs*",
+              "ViewState": "AgIAACwAAAAAAAAAAAAuwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:01:06.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "local.settings.json",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers.Functions\\ABCRetailers.Functions\\local.settings.json",
+              "RelativeDocumentMoniker": "..\\..\\ABCRetailers.Functions\\ABCRetailers.Functions\\local.settings.json",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers.Functions\\ABCRetailers.Functions\\local.settings.json",
+              "RelativeToolTip": "..\\..\\ABCRetailers.Functions\\ABCRetailers.Functions\\local.settings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAADXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-06T11:00:10.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers.Functions\\ABCRetailers.Functions\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\ABCRetailers.Functions\\ABCRetailers.Functions\\Program.cs",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers.Functions\\ABCRetailers.Functions\\Program.cs",
+              "RelativeToolTip": "..\\..\\ABCRetailers.Functions\\ABCRetailers.Functions\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAuwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:00:04.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GeneratedFunctionExecutor.g.cs",
+              "DocumentMoniker": "C:\\Users\\tc\\AppData\\Local\\Temp\\.vsdbgsrc\\3ff527b88c9f0e41ac9a8007673270971478c00f\\GeneratedFunctionExecutor.g.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\3ff527b88c9f0e41ac9a8007673270971478c00f\\GeneratedFunctionExecutor.g.cs",
+              "ToolTip": "C:\\Users\\tc\\AppData\\Local\\Temp\\.vsdbgsrc\\3ff527b88c9f0e41ac9a8007673270971478c00f\\GeneratedFunctionExecutor.g.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\3ff527b88c9f0e41ac9a8007673270971478c00f\\GeneratedFunctionExecutor.g.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAwwDQAAACFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:58:50.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAuwEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T09:49:19.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ABCRetailers.csproj",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\ABCRetailers.csproj",
+              "RelativeDocumentMoniker": "ABCRetailers.csproj",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\ABCRetailers.csproj",
+              "RelativeToolTip": "ABCRetailers.csproj",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-11T09:13:46.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FunctionsApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Services\\FunctionsApiClient.cs",
+              "RelativeDocumentMoniker": "Services\\FunctionsApiClient.cs",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Services\\FunctionsApiClient.cs",
+              "RelativeToolTip": "Services\\FunctionsApiClient.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAADwvz0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T09:16:26.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T06:33:44.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-05T12:07:43.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-18T06:28:13.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Controllers\\OrderController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwJ8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T09:27:26.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrderCreateView.cs",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Models\\ViewModels\\OrderCreateView.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\OrderCreateView.cs",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Models\\ViewModels\\OrderCreateView.cs",
+              "RelativeToolTip": "Models\\ViewModels\\OrderCreateView.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAQwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T09:14:56.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAuwEwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T06:45:46.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAuwFYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T06:57:38.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UploadController.cs",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Controllers\\UploadController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UploadController.cs",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Controllers\\UploadController.cs",
+              "RelativeToolTip": "Controllers\\UploadController.cs",
+              "ViewState": "AgIAAAkBAAAAAAAAAAAAAA4BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T09:27:50.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Order\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Order\\Create.cshtml",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Order\\Create.cshtml",
+              "RelativeToolTip": "Views\\Order\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T09:12:44.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ABCRetailers.Functions.csproj",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\ABCRetailers.Functions.csproj",
+              "RelativeDocumentMoniker": "ABCRetailers.Functions.csproj",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\ABCRetailers.Functions.csproj",
+              "RelativeToolTip": "ABCRetailers.Functions.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-05T13:39:26.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MockFunctionsApi.cs",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Services\\MockFunctionsApi.cs",
+              "RelativeDocumentMoniker": "Services\\MockFunctionsApi.cs",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Services\\MockFunctionsApi.cs",
+              "RelativeToolTip": "Services\\MockFunctionsApi.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAADwv8MAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T13:55:18.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Product\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Product\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Product\\Delete.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAAAuwDoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T08:20:16.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Order\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Order\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Order\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Order\\Edit.cshtml",
+              "ViewState": "AgIAADUAAAAAAAAAAAAuwE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T07:09:06.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAACwAAAAAAAAAAAAuwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T09:48:35.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IFunctionsApi.cs",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Services\\IFunctionsApi.cs",
+              "RelativeDocumentMoniker": "Services\\IFunctionsApi.cs",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Services\\IFunctionsApi.cs",
+              "RelativeToolTip": "Services\\IFunctionsApi.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T09:17:07.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Order\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Order\\Index.cshtml",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Order\\Index.cshtml",
+              "RelativeToolTip": "Views\\Order\\Index.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAuwE0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-19T18:44:27.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Order\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Order\\Details.cshtml",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Order\\Details.cshtml",
+              "RelativeToolTip": "Views\\Order\\Details.cshtml",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAuwH8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T07:16:42.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Upload\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Upload\\Index.cshtml",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Upload\\Index.cshtml",
+              "RelativeToolTip": "Views\\Upload\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T07:10:13.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "FileUploadModel.cs",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Models\\FileUploadModel.cs",
+              "RelativeDocumentMoniker": "Models\\FileUploadModel.cs",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Models\\FileUploadModel.cs",
+              "RelativeToolTip": "Models\\FileUploadModel.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAgwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T09:12:09.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Customer\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Customer\\Index.cshtml",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Customer\\Index.cshtml",
+              "RelativeToolTip": "Views\\Customer\\Index.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAAAuwEkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T06:43:33.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Customer\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Customer\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Customer\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Customer\\Edit.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAuwEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T06:57:22.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Customer\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Customer\\Create.cshtml",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Customer\\Create.cshtml",
+              "RelativeToolTip": "Views\\Customer\\Create.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAuwD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T06:45:23.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAuwNcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T06:38:44.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "HomeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Models\\ViewModels\\HomeViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\HomeViewModel.cs",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Models\\ViewModels\\HomeViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\HomeViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T09:14:29.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAuwDsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T06:37:19.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAuwIIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T09:26:47.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "Controllers\\CustomerController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAowEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T09:26:14.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Order.cs",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Models\\Order.cs",
+              "RelativeToolTip": "Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T09:11:06.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T09:08:51.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\tc\\OneDrive\\Desktop\\ABCRetailers\\ABCRetailers\\Models\\Customer.cs",
+              "RelativeToolTip": "Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T09:07:50.168Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

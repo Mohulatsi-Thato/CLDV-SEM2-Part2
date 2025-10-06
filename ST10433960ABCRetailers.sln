@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ST10433960ABCRetailers", "ST10433960ABCRetailers\ST10433960ABCRetailers.csproj", "{D0ED066A-B75C-4BE0-AC0D-0640ED9C9E05}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ABCRetailers.Functions", "ABCRetailers.Functions\ABCRetailers.Functions.csproj", "{B6F765C0-3ABA-436A-A239-724DB6799E59}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D0ED066A-B75C-4BE0-AC0D-0640ED9C9E05}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0ED066A-B75C-4BE0-AC0D-0640ED9C9E05}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0ED066A-B75C-4BE0-AC0D-0640ED9C9E05}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0ED066A-B75C-4BE0-AC0D-0640ED9C9E05}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B6F765C0-3ABA-436A-A239-724DB6799E59}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6F765C0-3ABA-436A-A239-724DB6799E59}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6F765C0-3ABA-436A-A239-724DB6799E59}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6F765C0-3ABA-436A-A239-724DB6799E59}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {47CEB54C-7E85-4789-B420-71C000778A95}
+	EndGlobalSection
+EndGlobal

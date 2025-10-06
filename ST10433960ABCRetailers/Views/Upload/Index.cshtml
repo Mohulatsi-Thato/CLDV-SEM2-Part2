@@ -1,0 +1,319 @@
+﻿@{
+    ViewData["Title"] = "Generate Invoice";
+}
+
+<div class="container-fluid">
+    <div class="row">
+        <!-- Search Panel -->
+        <div class="col-md-4">
+            <div class="card shadow-sm">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="card-title mb-0">
+                        <i class="fas fa-search me-2"></i>Search Customer
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <div class="form-group mb-3">
+                        <label class="form-label fw-bold">Enter Customer Name or Email</label>
+                        <div class="input-group">
+                            <input type="text" class="form-control form-control-lg" id="customerSearch"
+                                   placeholder="Type customer name or email...">
+                            <button class="btn btn-primary" type="button" id="searchCustomerBtn">
+                                <i class="fas fa-search"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Search Results -->
+                    <div id="searchResults" class="mb-3" style="display: none;">
+                        <h6 class="fw-bold text-primary mb-3">Select Customer:</h6>
+                        <div id="customersList" class="list-group"></div>
+                    </div>
+
+                    <!-- Customer Info -->
+                    <div id="customerInfo" class="mb-3" style="display: none;">
+                        <h6 class="fw-bold text-success mb-3">Customer Selected:</h6>
+                        <div id="customerDetails" class="card border-success bg-light"></div>
+                    </div>
+
+                    <!-- Orders Selection -->
+                    <div id="ordersSection" class="mb-3" style="display: none;">
+                        <h6 class="fw-bold text-primary mb-3">Select Order:</h6>
+                        <select id="ordersSelect" class="form-select">
+                            <option value="">-- Choose an order --</option>
+                        </select>
+                    </div>
+
+                    <!-- Generate Button -->
+                    <div id="generateSection" style="display: none;">
+                        <button class="btn btn-success btn-lg w-100 mt-3" id="generateInvoiceBtn">
+                            <i class="fas fa-file-invoice-dollar me-2"></i>Generate Invoice
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Instructions -->
+            <div class="card mt-4 border-warning">
+                <div class="card-header bg-warning text-dark">
+                    <h6 class="mb-0"><i class="fas fa-info-circle me-2"></i>How to Use</h6>
+                </div>
+                <div class="card-body">
+                    <ol class="small">
+                        <li>Enter customer name or email</li>
+                        <li>Select customer from results</li>
+                        <li>Choose an order</li>
+                        <li>Generate professional invoice</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Invoice Display -->
+        <div class="col-md-8">
+            <div class="card shadow-sm">
+                <div class="card-header bg-success text-white">
+                    <h5 class="card-title mb-0">
+                        <i class="fas fa-receipt me-2"></i>Retail Business Invoice
+                    </h5>
+                </div>
+                <div class="card-body p-0">
+                    <div id="invoicePreview" class="text-center text-muted py-5">
+                        <i class="fas fa-receipt fa-4x mb-3 opacity-50"></i>
+                        <h4>Invoice Preview</h4>
+                        <p class="mb-0">Search for a customer and select an order to generate a professional invoice.</p>
+                    </div>
+                    <div id="invoiceDisplay" style="display: none;">
+                        <!-- Invoice will be displayed here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        let selectedCustomerId = '';
+        let selectedOrderId = '';
+
+        // Search customer function
+        document.getElementById('searchCustomerBtn').addEventListener('click', searchCustomer);
+        document.getElementById('customerSearch').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') searchCustomer();
+        });
+
+        function searchCustomer() {
+            const searchTerm = document.getElementById('customerSearch').value.trim();
+            const resultsDiv = document.getElementById('searchResults');
+            const customersList = document.getElementById('customersList');
+
+            if (!searchTerm) {
+                showAlert('Please enter a customer name or email to search.', 'warning');
+                return;
+            }
+
+            customersList.innerHTML = `
+                <div class="text-center py-3">
+                    <div class="spinner-border text-primary" role="status"></div>
+                    <p class="mt-2 mb-0">Searching customers...</p>
+                </div>
+            `;
+            resultsDiv.style.display = 'block';
+
+            fetch('/Upload/SearchCustomer', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                body: `customerSearch=${encodeURIComponent(searchTerm)}`
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    customersList.innerHTML = '';
+                    if (data.customers.length === 0) {
+                        customersList.innerHTML = '<div class="alert alert-warning">No customers found.</div>';
+                        return;
+                    }
+
+                    data.customers.forEach(customer => {
+                        const customerItem = document.createElement('button');
+                        customerItem.type = 'button';
+                        customerItem.className = 'list-group-item list-group-item-action';
+                        customerItem.innerHTML = `
+                            <div class="d-flex w-100 justify-content-between">
+                                <h6 class="mb-1">${customer.firstName} ${customer.lastName}</h6>
+                                <small>Click to select</small>
+                            </div>
+                            <p class="mb-1">${customer.email}</p>
+                            <small class="text-muted">${customer.phone}</small>
+                        `;
+                        customerItem.addEventListener('click', () => selectCustomer(customer.id));
+                        customersList.appendChild(customerItem);
+                    });
+
+                } else {
+                    customersList.innerHTML = `<div class="alert alert-danger">${data.message}</div>`;
+                }
+            })
+            .catch(error => {
+                customersList.innerHTML = '<div class="alert alert-danger">Error searching customers</div>';
+            });
+        }
+
+        function selectCustomer(customerId) {
+            selectedCustomerId = customerId;
+            loadCustomerOrders(customerId);
+        }
+
+        function loadCustomerOrders(customerId) {
+            const customerInfo = document.getElementById('customerInfo');
+            const customerDetails = document.getElementById('customerDetails');
+            const ordersSection = document.getElementById('ordersSection');
+
+            fetch('/Upload/GetCustomerOrders', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                body: `customerId=${customerId}`
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    // Display customer info
+                    customerDetails.innerHTML = `
+                        <div class="card-body">
+                            <h6 class="card-title">${data.customer.firstName} ${data.customer.lastName}</h6>
+                            <p class="card-text mb-1"><i class="fas fa-envelope me-2"></i>${data.customer.email}</p>
+                            <p class="card-text mb-0"><i class="fas fa-phone me-2"></i>${data.customer.phone}</p>
+                        </div>
+                    `;
+                    customerInfo.style.display = 'block';
+
+                    // Populate orders dropdown
+                    const ordersSelect = document.getElementById('ordersSelect');
+                    ordersSelect.innerHTML = '<option value="">-- Choose an order --</option>';
+
+                    if (data.orders && data.orders.length > 0) {
+                        data.orders.forEach(order => {
+                            const option = document.createElement('option');
+                            option.value = order.id;
+                            option.textContent = `Order ${order.id} - ${order.totalAmount} - ${order.status}`;
+                            ordersSelect.appendChild(option);
+                        });
+                        ordersSection.style.display = 'block';
+                    } else {
+                        ordersSelect.innerHTML = '<option value="">No orders found for this customer</option>';
+                    }
+
+                    // Order selection handler
+                    ordersSelect.addEventListener('change', function() {
+                        selectedOrderId = this.value;
+                        document.getElementById('generateSection').style.display = selectedOrderId ? 'block' : 'none';
+                    });
+
+                } else {
+                    showAlert(data.message, 'danger');
+                }
+            })
+            .catch(error => {
+                showAlert('Error loading customer orders', 'danger');
+            });
+        }
+
+        // Generate invoice
+        document.getElementById('generateInvoiceBtn').addEventListener('click', generateInvoice);
+
+        function generateInvoice() {
+            if (!selectedCustomerId || !selectedOrderId) {
+                showAlert('Please select a customer and order.', 'warning');
+                return;
+            }
+
+            const invoicePreview = document.getElementById('invoicePreview');
+            const invoiceDisplay = document.getElementById('invoiceDisplay');
+
+            invoiceDisplay.innerHTML = `
+                <div class="text-center py-5">
+                    <div class="spinner-border text-success" role="status"></div>
+                    <p class="mt-3">Generating professional invoice...</p>
+                </div>
+            `;
+            invoiceDisplay.style.display = 'block';
+            invoicePreview.style.display = 'none';
+
+            fetch('/Upload/GenerateInvoice', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                body: `customerId=${selectedCustomerId}&orderId=${selectedOrderId}`
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    invoiceDisplay.innerHTML = data.invoiceHtml;
+                    showAlert(`Invoice generated successfully for ${data.customerName}`, 'success');
+                } else {
+                    invoiceDisplay.innerHTML = `
+                        <div class="alert alert-danger m-4">
+                            <h5>Error</h5>
+                            <p class="mb-0">${data.message}</p>
+                        </div>
+                    `;
+                }
+            })
+            .catch(error => {
+                invoiceDisplay.innerHTML = `
+                    <div class="alert alert-danger m-4">
+                        <h5>Error</h5>
+                        <p class="mb-0">Failed to generate invoice. Please try again.</p>
+                    </div>
+                `;
+            });
+        }
+
+        function showAlert(message, type) {
+            const alertDiv = document.createElement('div');
+            alertDiv.className = `alert alert-${type} alert-dismissible fade show`;
+            alertDiv.innerHTML = `
+                ${message}
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            `;
+
+            // Insert at top of page
+            const container = document.querySelector('.container-fluid');
+            container.insertBefore(alertDiv, container.firstChild);
+
+            // Auto remove after 5 seconds
+            setTimeout(() => {
+                if (alertDiv.parentElement) {
+                    alertDiv.remove();
+                }
+            }, 5000);
+        }
+    </script>
+
+    <style>
+        .list-group-item:hover {
+            background-color: #e3f2fd;
+            border-color: #2196f3;
+        }
+
+        .card {
+            border: none;
+            border-radius: 10px;
+        }
+
+        .form-control:focus, .form-select:focus {
+            border-color: #2196f3;
+            box-shadow: 0 0 0 0.2rem rgba(33, 150, 243, 0.25);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #2196f3, #1976d2);
+            border: none;
+        }
+
+        .btn-success {
+            background: linear-gradient(135deg, #4caf50, #388e3c);
+            border: none;
+        }
+    </style>
+}

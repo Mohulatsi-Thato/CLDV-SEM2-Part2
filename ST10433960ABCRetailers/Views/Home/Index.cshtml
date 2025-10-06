@@ -1,0 +1,206 @@
+﻿@model ABCRetailers.ViewModels.HomeViewModel
+
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="container py-4">
+    <!-- Header -->
+    <div class="text-center mb-5">
+        <h1 class="display-5 fw-bold text-primary">ABC Retailers Dashboard</h1>
+        <p class="lead text-muted">Manage your customers, products, and orders from one place</p>
+    </div>
+
+    <!-- Error Alert -->
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-warning alert-dismissible fade show shadow-sm" role="alert">
+            @TempData["Error"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    <!-- Stats Cards -->
+    <div class="row g-4 mb-5">
+        <div class="col-md-3">
+            <div class="card border-0 shadow-sm bg-gradient-primary text-white h-100">
+                <div class="card-body d-flex justify-content-between align-items-center">
+                    <div>
+                        <h3 class="mb-0">@Model.CustomerCount</h3>
+                        <small>Customers</small>
+                    </div>
+                    <i class="fas fa-users fa-2x opacity-75"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card border-0 shadow-sm bg-gradient-success text-white h-100">
+                <div class="card-body d-flex justify-content-between align-items-center">
+                    <div>
+                        <h3 class="mb-0">@Model.ProductCount</h3>
+                        <small>Products</small>
+                    </div>
+                    <i class="fas fa-boxes fa-2x opacity-75"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card border-0 shadow-sm bg-gradient-warning text-dark h-100">
+                <div class="card-body d-flex justify-content-between align-items-center">
+                    <div>
+                        <h3 class="mb-0">@Model.OrderCount</h3>
+                        <small>Total Orders</small>
+                    </div>
+                    <i class="fas fa-shopping-cart fa-2x opacity-75"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card border-0 shadow-sm bg-gradient-info text-white h-100">
+                <div class="card-body d-flex justify-content-between align-items-center">
+                    <div>
+                        <h3 class="mb-0">@Model.TotalRevenue.ToString("C")</h3>
+                        <small>Total Revenue</small>
+                    </div>
+                    <i class="fas fa-chart-line fa-2x opacity-75"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="card border-0 shadow-sm mb-5">
+        <div class="card-header bg-white border-0">
+            <h5 class="fw-semibold mb-0">Quick Actions</h5>
+        </div>
+        <div class="card-body">
+            <div class="row g-3">
+                <div class="col-md-3">
+                    <a asp-controller="Customer" asp-action="Create" class="btn btn-outline-primary w-100 py-3 rounded-3">
+                        <i class="fas fa-user-plus fa-lg mb-2"></i><br>
+                        Add Customer
+                    </a>
+                </div>
+                <div class="col-md-3">
+                    <a asp-controller="Product" asp-action="Create" class="btn btn-outline-success w-100 py-3 rounded-3">
+                        <i class="fas fa-plus-circle fa-lg mb-2"></i><br>
+                        Add Product
+                    </a>
+                </div>
+                <div class="col-md-3">
+                    <a asp-controller="Order" asp-action="Create" class="btn btn-outline-warning w-100 py-3 rounded-3">
+                        <i class="fas fa-cart-plus fa-lg mb-2"></i><br>
+                        Create Order
+                    </a>
+                </div>
+                <div class="col-md-3">
+                    <a asp-controller="Order" asp-action="Index" class="btn btn-outline-info w-100 py-3 rounded-3">
+                        <i class="fas fa-list fa-lg mb-2"></i><br>
+                        View Orders
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recent Orders -->
+    <div class="card border-0 shadow-sm">
+        <div class="card-header bg-white border-0 d-flex justify-content-between align-items-center">
+            <h5 class="fw-semibold mb-0">Recent Orders</h5>
+            <a asp-controller="Order" asp-action="Index" class="btn btn-sm btn-primary">View All</a>
+        </div>
+        <div class="card-body">
+            @if (Model.RecentOrders.Any())
+            {
+                <div class="table-responsive">
+                    <table class="table table-hover align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Order ID</th>
+                                <th>Customer</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                                <th>Date</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var order in Model.RecentOrders)
+                            {
+                                <tr>
+                                    <td>@order.Id?.Substring(0, Math.Min(8, order.Id.Length))...</td>
+                                    <td>@order.CustomerId?.Substring(0, Math.Min(8, order.CustomerId.Length))...</td>
+                                    <td>@order.TotalAmount.ToString("C")</td>
+                                    <td>
+                                        <span class="badge bg-@(order.Status == "Completed" ? "success" : "warning")">
+                                            @order.Status
+                                        </span>
+                                    </td>
+                                    <td>@order.CreatedAt.ToString("MMM dd, yyyy")</td>
+                                    <td>
+                                        <a asp-controller="Order" asp-action="Details"
+                                           asp-route-customerId="@order.CustomerId"
+                                           asp-route-orderId="@order.Id"
+                                           class="btn btn-sm btn-outline-primary">
+                                            View
+                                        </a>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+            else
+            {
+                <div class="text-center py-5 text-muted">
+                    <i class="fas fa-shopping-cart fa-3x mb-3"></i>
+                    <h5>No Orders Yet</h5>
+                    <p>Get started by creating your first order.</p>
+                    <a asp-controller="Order" asp-action="Create" class="btn btn-primary">Create First Order</a>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+@section Styles {
+    <style>
+        .bg-gradient-primary {
+            background: linear-gradient(135deg, #007bff, #00bfff);
+        }
+
+        .bg-gradient-success {
+            background: linear-gradient(135deg, #28a745, #5dd39e);
+        }
+
+        .bg-gradient-warning {
+            background: linear-gradient(135deg, #ffc107, #ffd76e);
+        }
+
+        .bg-gradient-info {
+            background: linear-gradient(135deg, #17a2b8, #6ad0f2);
+        }
+
+        .card {
+            border-radius: 1rem;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+            .card:hover {
+                transform: translateY(-3px);
+                box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            }
+
+        .btn {
+            border-radius: 0.75rem;
+        }
+
+        .table th {
+            font-weight: 600;
+        }
+    </style>
+}
